@@ -100,7 +100,7 @@
     "@jest/globals": "^30.5.2",
     "msw": "^3.0.13",
     "rejoinder": "^2.1.0",
-    "semver": "^7.8.5"
+    "semver": "^7.8.6"
   },
   "peerDependencies": {
     "next": ">=9"
