@@ -97,7 +97,7 @@
     "@-xun/fs": "^2.0.0",
     "@-xun/project-fs": "^2.0.7",
     "@-xun/symbiote": "^4.15.10",
-    "@jest/globals": "^30.4.1",
+    "@jest/globals": "^30.5.2",
     "msw": "^2.15.0",
     "rejoinder": "^2.1.0",
     "semver": "^7.8.5"
