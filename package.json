@@ -89,9 +89,9 @@
     "test:topological": "symbiote project topology --run test --env NODE_NO_WARNINGS=1"
   },
   "dependencies": {
-    "@whatwg-node/server": "^0.11.0",
+    "@whatwg-node/server": "^0.13.4",
     "cookie~1": "npm:cookie@^1.1.1",
-    "core-js": "^3.50.0"
+    "core-js": "^3.52.0"
   },
   "devDependencies": {
     "@-xun/fs": "^2.0.0",
