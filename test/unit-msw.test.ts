@@ -28,7 +28,7 @@ beforeAll(async () => {
     })
   );
 
-  server.listen({ onUnhandledRequest: 'error' });
+  server.listen({ onUnhandledFrame: 'error' });
 });
 
 afterEach(() => {
